@@ -1,0 +1,27 @@
+
+# Sistema operacional
+.DS_Store
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Frontend - Node.js
+node_modules/
+dist/
+coverage/
+*.log
+
+# Backend - Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+
+# Arquivos temporários
+*.tmp
+*.swp

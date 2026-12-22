@@ -1,0 +1,17 @@
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+exclude = [".venv"]
+
+[tool.ruff.lint]
+select = [
+    "E",  # Erros de estilo do pycodestyle
+    "F",  # Erros detectados pelo Pyflakes
+    "I",  # Organização de imports
+    "UP", # Atualizações de sintaxe Python
+    "B",  # Boas práticas e possíveis bugs
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
